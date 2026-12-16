@@ -14,7 +14,7 @@ public:
             smx = max(smx, sf[i]);
         }
         int mx = max(pmx, smx);
-        if(mx == n) return mx;
+        if(mx == n || mx == n-1) return n;
         int ans = mx;
         for (int i = 0; i < n; i++) {
             if (i > 0) ans = max(ans, pf[i - 1] + 1);
